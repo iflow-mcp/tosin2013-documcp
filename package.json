@@ -1,11 +1,11 @@
 {
-  "name": "documcp",
+  "name": "@iflow-mcp/tosin2013-documcp",
   "version": "0.5.10",
   "description": "Intelligent MCP server for GitHub Pages documentation deployment",
   "main": "dist/index.js",
   "type": "module",
   "bin": {
-    "documcp": "./dist/index.js"
+    "iflow-mcp_tosin2013-documcp": "./dist/index.js"
   },
   "scripts": {
     "build": "tsc",
